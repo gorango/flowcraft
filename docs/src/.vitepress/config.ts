@@ -191,6 +191,7 @@ export default defineConfig({
 								{ text: 'BullMQ', link: '/guide/adapters/bullmq' },
 								{ text: 'RabbitMQ', link: '/guide/adapters/rabbitmq' },
 								{ text: 'Kafka', link: '/guide/adapters/kafka' },
+								{ text: 'Floo', link: '/guide/adapters/floo' },
 							],
 						},
 					],

@@ -1,0 +1,33 @@
+{
+	"dependencies": {
+		"flowcraft": "^2.10.1",
+		"pg": "^8.21.0"
+	},
+	"description": "Flowcraft distributed adapter for Floo: job queue, context, and coordination on managed Postgres",
+	"devDependencies": {
+		"@types/pg": "^8.20.0",
+		"@vitest/coverage-v8": "^4.1.7",
+		"tsdown": "^0.22.0",
+		"typescript": "^6.0.3",
+		"vitest": "^4.1.7"
+	},
+	"exports": {
+		".": {
+			"import": "./dist/index.mjs",
+			"types": "./dist/index.d.mts"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"homepage": "https://flowcraft.js.org",
+	"name": "@flowcraft/floo-adapter",
+	"scripts": {
+		"build": "tsdown src/index.ts --format esm --dts",
+		"test": "vitest run src/*.test.ts",
+		"test:coverage": "vitest run src/*.test.ts --coverage",
+		"typecheck": "tsc --noEmit"
+	},
+	"type": "module",
+	"version": "0.1.0"
+}
