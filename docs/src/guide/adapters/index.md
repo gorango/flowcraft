@@ -16,6 +16,7 @@ Each adapter provides the necessary components to bridge Flowcraft's core runtim
 | **[@flowcraft/kafka-adapter](/guide/adapters/kafka)**           | Apache Kafka      | Cassandra       | Redis              | Extreme-scale, high-throughput streaming.      |
 | **[@flowcraft/cloudflare-adapter](/guide/adapters/cloudflare)** | Cloudflare Queues | Durable Objects | Cloudflare KV      | Edge computing, serverless Cloudflare Workers. |
 | **[@flowcraft/vercel-adapter](/guide/adapters/vercel)**         | Vercel Queues     | Redis           | Redis              | Serverless Next.js apps on Vercel.             |
+| **[@flowcraft/floo-adapter](/guide/adapters/floo)**             | PostgreSQL (SKIP LOCKED) | PostgreSQL      | PostgreSQL         | Workflows hosted on Floo; no broker or Redis.  |
 
 > [!TIP]
 > **Building Your Own Adapter**
